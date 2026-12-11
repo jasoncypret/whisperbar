@@ -35,6 +35,12 @@ if ! command -v sox &>/dev/null; then
   brew install sox
 fi
 
+# cairosvg needs libcairo at import time; pip does not install it.
+if ! brew list cairo &>/dev/null; then
+  warn "cairo not found — installing via Homebrew…"
+  brew install cairo
+fi
+
 if ! "$PYTHON" --version &>/dev/null; then
   warn "Python 3.12 not found — installing via Homebrew…"
   brew install python@3.12
