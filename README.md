@@ -29,7 +29,7 @@ chmod +x install.sh
 ```
 
 The install script will:
-1. Install `whisper-cpp` and `sox` via Homebrew if missing
+1. Install `whisper-cpp`, `sox` and `cairo` via Homebrew if missing
 2. Offer to download a Whisper model (tiny / base / small / medium)
 3. Install Python dependencies
 4. Register WhisperBar as a Login Item (LaunchAgent)
@@ -82,7 +82,7 @@ Settings are stored in `~/.config/whisperbar/config.json`:
 - Python 3.12 + PyObjC (AppKit, Quartz)
 - [whisper.cpp](https://github.com/ggerganov/whisper.cpp) via `whisper-cli`
 - [sox](https://sox.sourceforge.net) for audio capture
-- [cairosvg](https://cairosvg.org) for icon rendering
+- [cairosvg](https://cairosvg.org) for icon rendering (needs Homebrew `cairo`)
 
 ## License
 
